@@ -36,6 +36,11 @@ const MAYAR_DOWNSTREAMS = [
 		name: "jasaku", // AkutansiJasa
 		url: "https://jasaku.impian.asia/api/billing/mayar/webhook",
 	},
+	{
+		name: "pengaduan-ai",
+		url: "https://pengaduan.impian.asia/api/billing/mayar/webhook",
+		secretEnv: "PENGADUAN_WEBHOOK_SECRET",
+	},
 ];
 
 const FORWARD_TIMEOUT_MS = 10_000;
