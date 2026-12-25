@@ -41,6 +41,11 @@ const MAYAR_DOWNSTREAMS = [
 		url: "https://pengaduan.impian.asia/api/billing/mayar/webhook",
 		secretEnv: "PENGADUAN_WEBHOOK_SECRET",
 	},
+	{
+		name: "impian-edu",
+		url: "https://edu.impian.asia/api/mayar/webhook",
+		secretEnv: "EDU_WEBHOOK_SECRET",
+	},
 ];
 
 const FORWARD_TIMEOUT_MS = 10_000;
